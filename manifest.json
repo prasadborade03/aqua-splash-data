@@ -1,26 +1,26 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T22:05:56.467Z",
-  "totalImages": 1142,
+  "updatedAt": "2026-12-03T22:41:41.659Z",
+  "totalImages": 1103,
   "shardSize": 500,
   "shards": [
     {
       "index": 0,
       "key": "shards/shard-00.json",
-      "url": "https://cdn.jsdelivr.net/gh/prasadborade03/aqua-splash-data@main/shards/shard-00.json",
+      "url": "shards/shard-00.json",
       "count": 500
     },
     {
       "index": 1,
       "key": "shards/shard-01.json",
-      "url": "https://cdn.jsdelivr.net/gh/prasadborade03/aqua-splash-data@main/shards/shard-01.json",
+      "url": "shards/shard-01.json",
       "count": 500
     },
     {
       "index": 2,
       "key": "shards/shard-02.json",
-      "url": "https://cdn.jsdelivr.net/gh/prasadborade03/aqua-splash-data@main/shards/shard-02.json",
-      "count": 142
+      "url": "shards/shard-02.json",
+      "count": 103
     }
   ]
 }
