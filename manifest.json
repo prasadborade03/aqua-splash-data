@@ -1,14 +1,14 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T10:55:39.859Z",
-  "totalImages": 498,
+  "updatedAt": "2026-12-03T14:11:10.712Z",
+  "totalImages": 62,
   "shardSize": 500,
   "shards": [
     {
       "index": 0,
       "key": "shards/shard-00.json",
       "url": "https://cdn.jsdelivr.net/gh/prasadborade03/aqua-splash-data@main/shards/shard-00.json",
-      "count": 498
+      "count": 62
     }
   ]
 }
