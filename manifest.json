@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T21:45:50.994Z",
-  "totalImages": 645,
+  "updatedAt": "2026-12-03T22:05:56.467Z",
+  "totalImages": 1142,
   "shardSize": 500,
   "shards": [
     {
@@ -14,7 +14,13 @@
       "index": 1,
       "key": "shards/shard-01.json",
       "url": "https://cdn.jsdelivr.net/gh/prasadborade03/aqua-splash-data@main/shards/shard-01.json",
-      "count": 145
+      "count": 500
+    },
+    {
+      "index": 2,
+      "key": "shards/shard-02.json",
+      "url": "https://cdn.jsdelivr.net/gh/prasadborade03/aqua-splash-data@main/shards/shard-02.json",
+      "count": 142
     }
   ]
 }
