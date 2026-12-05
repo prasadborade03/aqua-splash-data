@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T22:41:41.659Z",
-  "totalImages": 1103,
+  "updatedAt": "2026-12-04T23:19:39.756Z",
+  "totalImages": 1213,
   "shardSize": 500,
   "shards": [
     {
@@ -20,7 +20,7 @@
       "index": 2,
       "key": "shards/shard-02.json",
       "url": "shards/shard-02.json",
-      "count": 103
+      "count": 213
     }
   ]
 }

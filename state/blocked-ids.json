@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T22:41:41.473Z",
+  "updatedAt": "2026-12-04T23:19:39.546Z",
   "blockedIds": [
     "openverse-f87e2d06-f1c4-4129-9c79-69a47116e46c",
     "wikimedia-20477377",
@@ -39,7 +39,12 @@
     "nasa-PIA23787",
     "openverse-c3edf67b-1755-46d6-8a8a-551961698cd5",
     "openverse-234551d7-9fd3-427a-8e92-af70fcb23a8e",
-    "wikimedia-128787362"
+    "wikimedia-128787362",
+    "openverse-57518fbb-6193-40fc-8039-c054e5ac0a7a",
+    "openverse-7b3b73c8-0256-46fc-b176-8d634375c96a",
+    "nasa-PIA14173",
+    "nasa-PIA23174",
+    "openverse-4c59fca0-e734-4951-b888-4838d9e4c7d6"
   ],
   "blockedHashes": [
     "04044a47434a0404",
@@ -80,6 +85,11 @@
     "9a01240415081a0c",
     "05636436b3bb331b",
     "0bd4b2a4d4787807",
-    "d1d7674f35a54587"
+    "d1d7674f35a54587",
+    "0265250782b2e110",
+    "02062791e4e6581b",
+    "71e4aa9a989ed439",
+    "70e094a2b2a4f071",
+    "aa9a3622d8dca2b2"
   ]
 }
